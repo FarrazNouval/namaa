@@ -1,1 +1,1 @@
-from MarketingTools import CohortAnalysis, RFM
+from .MarketingTools import CohortAnalysis, RFM

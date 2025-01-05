@@ -1,1 +1,1 @@
-from OperationalTools import SeriesAssignment, ParallelAssignment
+from .OperationalTools import SeriesAssignment, ParallelAssignment

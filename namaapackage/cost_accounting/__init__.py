@@ -1,1 +1,1 @@
-from InventoryValuation import Material, InventoryFIFO
+from .InventoryValuation import Material, InventoryFIFO

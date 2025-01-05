@@ -1,7 +1,7 @@
 import pandas as pd
 import numpy as np
 from scipy.optimize import linear_sum_assignment
-from OperationalTools import ParallelAssignment, SeriesAssignment
+from namaapackage.operational.OperationalTools import ParallelAssignment
 
 x = [
     [12, 18, 22],
